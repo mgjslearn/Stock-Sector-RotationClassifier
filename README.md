@@ -1,13 +1,5 @@
-# ML-Group-43-Project
-
-/midterm_checkpoint: Directory that includes all relevent data and code to build our sector rotation classifier model for the midterm.  
-/midterm_checkpoint/all_sectors.csv: Data file with all of the relevant time-series stock data for each industry sector that we identified.  
-/midterm_checkpoint/all_sectors.csv.zip: Compressed zip file version of /all_sectors.csv.  
-/midterm_checkpoint/confusion_matrix_rfc.png: Image describing erformance visualization of Random Forest classifier predicting sector rotation strategies.  
-/midterm_checkpoint/feature_importances.csv: Data file that includes the scores detailing the relative importance of each sector is to the next best sector.   
-/midterm_checkpoint/model_v_baseline_graph.png: Image comparing model vs baseline accuracy.  
-/midterm_checkpoint/requirements.txt: Required python libraries to run code.  
-/midterm_checkpoint/sector_rotation_rfc_classifier.py: Code used to build our first random forest classifier model to determine the sector that will outperform next month.  
+# ML project for financial sector rotation prediction
+ 
 
 /final_deliverable: Directory that includes all relevent data and code to build out final sector rotation classifier model.  
 /final_deliverable/sector_rotation_rfc_classifier_output: Directory that includes the outputs of the final version of our python file.  
